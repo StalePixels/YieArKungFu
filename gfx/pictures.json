@@ -1,0 +1,14 @@
+{
+ "regions": [
+  {"name": "game", "page": 48, "first": "0x6000",
+   "pieces": [{"file": 1, "offset": 10119, "length": 39936}]}
+ ],
+ "groups": [
+  {"name": "game", "region": "game", "page": 53, "pages": 0, "pictures": []}
+ ],
+ "sets": [
+  {"name": "common", "first": 0, "count": 32}
+ ],
+ "pictures": [],
+ "data": []
+}

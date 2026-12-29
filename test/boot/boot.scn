@@ -1,0 +1,12 @@
+# The start-up beside the original: Layer 2 has the loading screen.
+# test/next/look.sh has made build/test/tape.tzx, a copy of the tape under a name with no spaces.
+put $YAK_GAME/build/release/YieArKungFu.nex /yak/yak.nex
+put $YAK_GAME/build/test/tape.tzx /yak/tape.tzx
+autostart .cd "/yak"
+autostart MOVE "tape.tzx" TO "Yie Ar Kung Fu.tzx"
+autostart .nexload yak.nex
+no-network
+mame -nothrottle
+seconds 13
+timeout 60
+layer2 12 loading

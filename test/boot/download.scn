@@ -1,0 +1,9 @@
+# The start-up with no tape on the card: the program downloads it from the NBN server, and
+# goes on only when the size and the CRC32 are right.
+# At real speed, as every test of the network. The machine must be on the internet.
+put $YAK_GAME/build/release/YieArKungFu.nex /yak/yak.nex
+autostart .cd "/yak"
+autostart .nexload yak.nex
+live cdn.nextbestnetwork.com
+seconds 45
+snap 12 43
