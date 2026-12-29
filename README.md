@@ -4,6 +4,18 @@ An enhancer for the ZX Spectrum Next. It plays your own copy of Yie Ar Kung Fu, 
 
 The program is a new engine, made with [SPO/OGE](https://github.com/StalePixels/SPOOGE). The original's pictures, texts, tables and tunes come from your tape file on the SD card, and the program does not start without it.
 
+<img src="docs/screenshots/falls.png" width="256" height="192" alt="Oolong leaps at Buchu, who kicks, in front of the waterfalls"> <img src="docs/screenshots/temple.png" width="256" height="192" alt="Oolong jumps over the kick of Tonfun, in front of the temple"> <img src="docs/screenshots/title.png" width="256" height="192" alt="The loading screen: the name of the game in front of a sunset">
+
+## Get the game
+
+The game is on SPUN, the Next's package manager: [Yie Ar Kung Fu Enhancer](https://spun.nextbestnetwork.com/catalogue/up5j08). On a Next with SPUN:
+
+```
+.spun get up5j08
+```
+
+Or download the [zip](https://spun.nextbestnetwork.com/catalogue/up5j08/download) and copy its files to a folder on the SD card. The game's page is [www.stalepixels.com/dev/spooge/yie_ar_kung_fu](https://www.stalepixels.com/dev/spooge/yie_ar_kung_fu/).
+
 ## Play
 
 Put these in one folder on the SD card:
